@@ -1,0 +1,12 @@
+[package]
+name = "photo-storage-calc"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "Zero-dependency no_std calculator for photo counts and video recording hours per decimal gigabyte (Apple HEIF/ProRAW/4K and Canon JPEG/RAW byte specs)."
+homepage = "https://storagebites.com/how-many-photos"
+documentation = "https://docs.rs/photo-storage-calc"
+repository = "https://github.com/arbitrlabs/photo-storage-calc"
+readme = "README.md"
+keywords = ["photography", "storage", "calculator", "heic", "video"]
+categories = ["multimedia", "no-std", "mathematics"]
